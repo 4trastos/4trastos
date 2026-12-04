@@ -63,6 +63,13 @@
 
 ---
 
+## 🔐 Criptografía Aplicada
+
+| Proyecto         | Descripción | Última actualización |
+|------------------|-------------|----------------------|
+| [`ft_ssl`](https://github.com/4trastos/ft_ssl) | Implementación de algoritmos de hash criptográfico (MD5 y SHA-256) en C, explorando primitivas criptográficas, operaciones a nivel de bits, integridad de datos y manipulación de memoria de bajo nivel. | ![Last update](https://img.shields.io/github/last-commit/4trastos/ft_ssl?style=flat-square) |
+
+---
 
 ## 🎮 Proyectos Gráficos y Juegos
 
