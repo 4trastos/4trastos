@@ -189,6 +189,7 @@ Testeadas localmente con Criterion antes de envío.
 
 | Proyecto         | Descripción | Última actualización |
 |------------------|-------------|----------------------|
+| [`Blade_Runner_Terminal_Launcher`](https://github.com/4trastos/Blade_Runner_TL) | Una app de escritorio con seis pantallas interactivas de estética tech-noir inspirado en la película BladeRunner. | ![Última actualización](https://img.shields.io/github/last-commit/4trastos/Blade_Runner_TL?style=flat-square) |
 | [`MIT 6.1810 — Operating System Engineering`](https://github.com/4trastos/mit-6.1810-operating-systems) | Laboratorio práctico de ingeniería de sistemas operativos con xv6 y RISC-V. Estudio de kernel, llamadas al sistema, gestión de memoria, procesos y concurrencia. | ![Última actualización](https://img.shields.io/github/last-commit/4trastos/mit-6.1810-operating-systems?style=flat-square) |
 | [`Clonador de Tarjetas (SLE4442)`](https://github.com/4trastos/Card_Cloner_-SLE4442-) | Herramientas para leer y clonar las tarjetas de memoria descatalogadas de equipos Eavporativos usando un lector ACS ACR39U en Linux y en macOS.| ![Última actualización](https://img.shields.io/github/last-commit/4trastos/Card_Cloner_-SLE4442-?style=flat-square) |
 | [`Retro Terminal Themes`](https://github.com/4trastos/Retro-Terminal-Themes) | Este proyecto permite cambiar fácilmente los colores de **GNOME Terminal** al estilo de computadoras antiguas.| ![Última actualización](https://img.shields.io/github/last-commit/4trastos/Retro-Terminal-Themes?style=flat-square) |
